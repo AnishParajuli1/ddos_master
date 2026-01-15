@@ -91,7 +91,7 @@ Violating these rules may result in **criminal charges** and **network bans**.
 ---
 
 ## 🙏 Credits
-
+- [`Rupseh Khadka`](https://github.com/Rupeshkhadka4)
 - [`hping3`](http://www.hping.org/)
 - [`slowloris`](https://github.com/gkbrk/slowloris)
 - [`GoldenEye`](https://github.com/jseidl/GoldenEye)
