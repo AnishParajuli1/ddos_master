@@ -30,7 +30,7 @@ GitHub: [https://github.com/ParajuliCoder](https://github.com/ParajuliCoder)
 ```bash
 sudo apt update
 sudo apt install git -y
-git clone https://github.com/ParajuliCoder/ddos-master
+git clone https://github.com/ParajuliCoder/ddos_master.git
 cd ddos-master
 chmod +x ddos-master.sh
 ./ddos-master.sh
