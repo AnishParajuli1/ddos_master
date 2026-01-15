@@ -14,13 +14,12 @@ cat << "EOF"
 EOF
 
 echo ""
-echo -e "${GREEN}Created by: anish parajuli${RESET}"
-echo ""
-
 # === COLORS ===
 GREEN="\033[1;32m"
 RED="\033[1;31m"
 RESET="\033[0m"
+echo -e "${GREEN}Created by: anish parajuli${RESET}"
+echo ""
 
 # === GLOBAL VARIABLES ===
 HPING_DELAY=""
