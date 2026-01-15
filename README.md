@@ -31,7 +31,7 @@ GitHub: [https://github.com/ParajuliCoder](https://github.com/ParajuliCoder)
 sudo apt update
 sudo apt install git -y
 git clone https://github.com/ParajuliCoder/ddos_master.git
-cd ddos-master
+cd ddos_master
 chmod +x ddos-master.sh
 ./ddos-master.sh
 ```
